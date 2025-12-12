@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/backend/src/main/java/com/grocery/dto/GroceryGroupDTO.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/backend/src/main/java/com/grocery/dto/GroceryGroupDTO.java" />
+              <option name="updatedContent" value="package com.grocery.dto;&#10;&#10;import com.grocery.model.GroceryGroup;&#10;import lombok.AllArgsConstructor;&#10;import lombok.Data;&#10;import lombok.NoArgsConstructor;&#10;&#10;@Data&#10;@NoArgsConstructor&#10;@AllArgsConstructor&#10;public class GroceryGroupDTO {&#10;    private Long id;&#10;    private String name;&#10;    private String inviteCode;&#10;    private Integer memberCount;&#10;&#10;    public static GroceryGroupDTO fromEntity(GroceryGroup group) {&#10;        return new GroceryGroupDTO(&#10;                group.getId(),&#10;                group.getName(),&#10;                group.getInviteCode(),&#10;                group.getMembers() != null ? group.getMembers().size() : 0&#10;        );&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
